@@ -44,7 +44,7 @@ namespace SpriggullVariants
         {
             main = MelonPreferences.CreateCategory("SpriggullVariants", "Spriggull Variants");
             Enabled = main.CreateEntry("Enabled", true, "Enabled", "Server: turn variant spawning on or off. The birds stay registered either way, so saved ones keep loading.");
-            Mode = main.CreateEntry("Mode", "count", "Mode", "Server: count = leave natural spawns alone and only count how many would have been variants. live = a share of natural spriggulls hatch as variants. off = nothing.");
+            Mode = main.CreateEntry("Mode", "live", "Mode", "Server: live = a share of natural spriggulls hatch as variants. count = leave natural spawns alone and only count how many would have been variants. off = nothing.");
             SpawnShare = main.CreateEntry("SpawnShare", 0.15f, "Spawn share", "Server: share of natural spriggull spawns that become a variant, from 0 to 1 (0.15 = about one in seven).");
             Log = main.CreateEntry("Log", false, "Log", "Server: one log line per variant spawn and per count roll.");
 

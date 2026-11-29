@@ -13,7 +13,7 @@ namespace SpriggullVariants
 {
     public class QuestMod : MelonMod
     {
-        public const string Version = "0.1.0";
+        public const string Version = "0.1.1";
         static MelonLogger.Instance log;
         static GameObject holder;
         static bool done;

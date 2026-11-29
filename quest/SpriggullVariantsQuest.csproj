@@ -4,7 +4,7 @@
     <Nullable>disable</Nullable>
     <AssemblyName>SpriggullVariantsQuest</AssemblyName>
     <RootNamespace>SpriggullVariants</RootNamespace>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <DefineConstants>QUEST</DefineConstants>
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>

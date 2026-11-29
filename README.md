@@ -31,9 +31,9 @@ Put `SpriggullVariants.dll` in `Mods` on the server and on every PC client, and
 `UserData/MelonPreferences.cfg`, one category per feature:
 
 - `SpriggullVariants`: `Enabled`, `Mode`, `SpawnShare`, `Log`.
-  - `Mode` starts as `count`: natural spawns stay native and the server only counts how many would
-    have been variants.
-  - Set `live` to let variants hatch.
+  - `Mode` starts as `live`: variants hatch in the wild as soon as the server starts.
+  - `count` keeps natural spawns native and only counts how many would have been variants.
+    `off` does nothing.
 - `SpriggullVariants_<Colours>`: per variant `Enabled`, `Weight`, `FeatherRolls`,
   `BodyFeatherChance`, `PatchFeatherChance`, `DrumstickRolls`.
 - `SpriggullVariants_Look` (client): `Recolour`, `TextureSize`, plus a hue, saturation and
